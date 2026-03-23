@@ -1,0 +1,57 @@
+2026-03-23 13:10:48 INFO  TC_001_AccountRegistrationTest:22 - ********** Starting TC_001_AccountRegistrationTest **********
+2026-03-23 13:10:48 DEBUG TC_001_AccountRegistrationTest:23 - This is debug log message
+2026-03-23 13:10:48 INFO  TC_001_AccountRegistrationTest:27 - Clicked the my account button
+2026-03-23 13:10:48 INFO  TC_001_AccountRegistrationTest:29 - Clicked the register button
+2026-03-23 13:10:48 INFO  TC_001_AccountRegistrationTest:31 - providing the customer details
+2026-03-23 13:10:49 INFO  TC_001_AccountRegistrationTest:39 - provided the customer details
+2026-03-23 13:10:49 INFO  TC_001_AccountRegistrationTest:41 - Clicked the agree button
+2026-03-23 13:10:50 INFO  TC_001_AccountRegistrationTest:43 - Clicked the continue button
+2026-03-23 13:10:50 INFO  TC_001_AccountRegistrationTest:44 - Validating the confirmation message
+2026-03-23 13:10:50 INFO  TC_001_AccountRegistrationTest:47 - ****TC001 Passed****
+2026-03-23 13:10:50 INFO  TC_001_AccountRegistrationTest:53 - ****Finished TC_001 test case execution*****
+2026-03-23 13:10:52 INFO  TC_002_LoginTest:16 - ********** Starting TC_002_LoginTest **********
+2026-03-23 13:10:52 DEBUG TC_002_LoginTest:17 - This is debug log message
+2026-03-23 13:10:52 INFO  TC_002_LoginTest:21 - Clicked the my account button
+2026-03-23 13:10:52 INFO  TC_002_LoginTest:23 - Clicked the login button
+2026-03-23 13:10:52 INFO  TC_002_LoginTest:25 - providing the login details
+2026-03-23 13:10:52 INFO  TC_002_LoginTest:29 - Clicked the login button
+2026-03-23 13:10:53 INFO  TC_002_LoginTest:33 - ****TC002 Passed****
+2026-03-23 13:10:53 INFO  TC_002_LoginTest:39 - ****Finished TC_002 test case execution*****
+2026-03-23 13:18:58 INFO  TC_001_AccountRegistrationTest:22 - ********** Starting TC_001_AccountRegistrationTest **********
+2026-03-23 13:18:58 DEBUG TC_001_AccountRegistrationTest:23 - This is debug log message
+2026-03-23 13:18:58 INFO  TC_001_AccountRegistrationTest:27 - Clicked the my account button
+2026-03-23 13:18:58 INFO  TC_001_AccountRegistrationTest:29 - Clicked the register button
+2026-03-23 13:18:58 INFO  TC_001_AccountRegistrationTest:31 - providing the customer details
+2026-03-23 13:18:59 INFO  TC_001_AccountRegistrationTest:39 - provided the customer details
+2026-03-23 13:18:59 INFO  TC_001_AccountRegistrationTest:41 - Clicked the agree button
+2026-03-23 13:19:00 INFO  TC_001_AccountRegistrationTest:43 - Clicked the continue button
+2026-03-23 13:19:00 INFO  TC_001_AccountRegistrationTest:44 - Validating the confirmation message
+2026-03-23 13:19:00 INFO  TC_001_AccountRegistrationTest:47 - ****TC001 Passed****
+2026-03-23 13:19:00 INFO  TC_001_AccountRegistrationTest:53 - ****Finished TC_001 test case execution*****
+2026-03-23 13:19:02 INFO  TC_002_LoginTest:16 - ********** Starting TC_002_LoginTest **********
+2026-03-23 13:19:02 DEBUG TC_002_LoginTest:17 - This is debug log message
+2026-03-23 13:19:03 INFO  TC_002_LoginTest:21 - Clicked the my account button
+2026-03-23 13:19:03 INFO  TC_002_LoginTest:23 - Clicked the login button
+2026-03-23 13:19:03 INFO  TC_002_LoginTest:25 - providing the login details
+2026-03-23 13:19:03 INFO  TC_002_LoginTest:29 - Clicked the login button
+2026-03-23 13:19:07 INFO  TC_002_LoginTest:33 - ****TC002 Passed****
+2026-03-23 13:19:07 INFO  TC_002_LoginTest:39 - ****Finished TC_002 test case execution*****
+2026-03-23 13:25:48 INFO  TC_001_AccountRegistrationTest:22 - ********** Starting TC_001_AccountRegistrationTest **********
+2026-03-23 13:25:48 DEBUG TC_001_AccountRegistrationTest:23 - This is debug log message
+2026-03-23 13:25:48 INFO  TC_001_AccountRegistrationTest:27 - Clicked the my account button
+2026-03-23 13:25:48 INFO  TC_001_AccountRegistrationTest:29 - Clicked the register button
+2026-03-23 13:25:48 INFO  TC_001_AccountRegistrationTest:31 - providing the customer details
+2026-03-23 13:25:49 INFO  TC_001_AccountRegistrationTest:39 - provided the customer details
+2026-03-23 13:25:49 INFO  TC_001_AccountRegistrationTest:41 - Clicked the agree button
+2026-03-23 13:25:50 INFO  TC_001_AccountRegistrationTest:43 - Clicked the continue button
+2026-03-23 13:25:50 INFO  TC_001_AccountRegistrationTest:44 - Validating the confirmation message
+2026-03-23 13:25:50 INFO  TC_001_AccountRegistrationTest:47 - ****TC001 Passed****
+2026-03-23 13:25:50 INFO  TC_001_AccountRegistrationTest:53 - ****Finished TC_001 test case execution*****
+2026-03-23 13:25:52 INFO  TC_002_LoginTest:16 - ********** Starting TC_002_LoginTest **********
+2026-03-23 13:25:52 DEBUG TC_002_LoginTest:17 - This is debug log message
+2026-03-23 13:25:52 INFO  TC_002_LoginTest:21 - Clicked the my account button
+2026-03-23 13:25:53 INFO  TC_002_LoginTest:23 - Clicked the login button
+2026-03-23 13:25:53 INFO  TC_002_LoginTest:25 - providing the login details
+2026-03-23 13:25:53 INFO  TC_002_LoginTest:29 - Clicked the login button
+2026-03-23 13:25:54 INFO  TC_002_LoginTest:33 - ****TC002 Passed****
+2026-03-23 13:25:54 INFO  TC_002_LoginTest:39 - ****Finished TC_002 test case execution*****
